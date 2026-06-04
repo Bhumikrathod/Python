@@ -1,4 +1,4 @@
-print ("Python is Fun!") 
+print ("Python is hard language!") 
 
 print ("Hello World!")
 print ("Have a nice day!")
